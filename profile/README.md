@@ -7,38 +7,38 @@ through open-source collaboration, patents, and strategic execution.
 
 #### 🚀 What I'm currently working on
 
-- **[omec-project/util](https://github.com/omec-project/util)** -  *(today)*
-- **[omec-project/smf](https://github.com/omec-project/smf)** -  *(today)*
-- **[opennetworkinglab/aether-onramp](https://github.com/opennetworkinglab/aether-onramp)** -  *(1 day ago)*
-- **[opennetworkinglab/ims-helm-charts](https://github.com/opennetworkinglab/ims-helm-charts)** -  *(1 day ago)*
+- **[omec-project/util](https://github.com/omec-project/util)** -  *(1 day ago)*
+- **[opennetworkinglab/aether-docker-components](https://github.com/opennetworkinglab/aether-docker-components)** - Docker build for srsRAN *(1 day ago)*
+- **[omec-project/smf](https://github.com/omec-project/smf)** -  *(1 day ago)*
 - **[omec-project/.github](https://github.com/omec-project/.github)** -  *(1 day ago)*
+- **[omec-project/pcf](https://github.com/omec-project/pcf)** -  *(1 day ago)*
 - **[omec-project/sdcore-helm-charts](https://github.com/omec-project/sdcore-helm-charts)** - Helm charts used for SD-Core packaging *(1 day ago)*
-- **[opennetworkinglab/aether-docs](https://github.com/opennetworkinglab/aether-docs)** -  *(1 day ago)*
-- **[omec-project/sdcore-docs](https://github.com/omec-project/sdcore-docs)** - Documentation for SD-Core project *(2 days ago)*
+- **[opennetworkinglab/aether-onramp](https://github.com/opennetworkinglab/aether-onramp)** -  *(2 days ago)*
+- **[opennetworkinglab/ims-helm-charts](https://github.com/opennetworkinglab/ims-helm-charts)** -  *(2 days ago)*
 
 
 
 #### 📦 Latest releases I've contributed to
 
-- **[omec-project/util](https://github.com/omec-project/util)** ([v1.10.5](https://github.com/omec-project/util/releases/tag/v1.10.5)) -  *(today)*
-- **[opennetworkinglab/aether-docker-components](https://github.com/opennetworkinglab/aether-docker-components)** ([v1.1.0](https://github.com/opennetworkinglab/aether-docker-components/releases/tag/v1.1.0)) - Docker build for srsRAN *(today)*
-- **[omec-project/sdcore-helm-charts](https://github.com/omec-project/sdcore-helm-charts)** ([v6.1.6](https://github.com/omec-project/sdcore-helm-charts/releases/tag/v6.1.6)) - Helm charts used for SD-Core packaging *(today)*
-- **[omec-project/smf](https://github.com/omec-project/smf)** ([v4.3.6](https://github.com/omec-project/smf/releases/tag/v4.3.6)) -  *(today)*
-- **[omec-project/.github](https://github.com/omec-project/.github)** ([v0.1.3](https://github.com/omec-project/.github/releases/tag/v0.1.3)) -  *(1 day ago)*
-- **[opennetworkinglab/ims-helm-charts](https://github.com/opennetworkinglab/ims-helm-charts)** ([v0.0.3](https://github.com/opennetworkinglab/ims-helm-charts/releases/tag/v0.0.3)) -  *(1 day ago)*
-- **[omec-project/upf](https://github.com/omec-project/upf)** ([v2.6.6](https://github.com/omec-project/upf/releases/tag/v2.6.6)) - 5G Mobile Core User Plane *(3 days ago)*
+- **[omec-project/.github](https://github.com/omec-project/.github)** ([v0.1.4](https://github.com/omec-project/.github/releases/tag/v0.1.4)) -  *(today)*
+- **[omec-project/util](https://github.com/omec-project/util)** ([v1.10.5](https://github.com/omec-project/util/releases/tag/v1.10.5)) -  *(1 day ago)*
+- **[opennetworkinglab/aether-docker-components](https://github.com/opennetworkinglab/aether-docker-components)** ([v1.1.0](https://github.com/opennetworkinglab/aether-docker-components/releases/tag/v1.1.0)) - Docker build for srsRAN *(1 day ago)*
+- **[omec-project/sdcore-helm-charts](https://github.com/omec-project/sdcore-helm-charts)** ([v6.1.6](https://github.com/omec-project/sdcore-helm-charts/releases/tag/v6.1.6)) - Helm charts used for SD-Core packaging *(1 day ago)*
+- **[omec-project/smf](https://github.com/omec-project/smf)** ([v4.3.6](https://github.com/omec-project/smf/releases/tag/v4.3.6)) -  *(1 day ago)*
+- **[opennetworkinglab/ims-helm-charts](https://github.com/opennetworkinglab/ims-helm-charts)** ([v0.0.3](https://github.com/opennetworkinglab/ims-helm-charts/releases/tag/v0.0.3)) -  *(2 days ago)*
+- **[omec-project/upf](https://github.com/omec-project/upf)** ([v2.6.6](https://github.com/omec-project/upf/releases/tag/v2.6.6)) - 5G Mobile Core User Plane *(4 days ago)*
 - **[omec-project/pfcpsim](https://github.com/omec-project/pfcpsim)** ([v1.5.11](https://github.com/omec-project/pfcpsim/releases/tag/v1.5.11)) - PFCP client simulator used for UPF testing *(1 week ago)*
 
 #### 🔧 Recent Pull Requests
 
-- [Use internal :ref: links for blueprints in the quick reference table](https://github.com/opennetworkinglab/aether-docs/pull/108) on **[opennetworkinglab/aether-docs](https://github.com/opennetworkinglab/aether-docs)** *(1 day ago)*
-- [Document end-to-end VoNR testing via OnRamp; narrow unverified scope](https://github.com/opennetworkinglab/ims-helm-charts/pull/8) on **[opennetworkinglab/ims-helm-charts](https://github.com/opennetworkinglab/ims-helm-charts)** *(1 day ago)*
-- [Use YAML comments for Jinja control lines in OnRamp values parsing](https://github.com/omec-project/.github/pull/241) on **[omec-project/.github](https://github.com/omec-project/.github)** *(1 day ago)*
-- [Add an IMS deployment component and drop the IMS-specific SD-Core values file](https://github.com/opennetworkinglab/aether-docs/pull/107) on **[opennetworkinglab/aether-docs](https://github.com/opennetworkinglab/aether-docs)** *(1 day ago)*
-- [Make release creation idempotent so failed publishes can be re-run](https://github.com/opennetworkinglab/ims-helm-charts/pull/7) on **[opennetworkinglab/ims-helm-charts](https://github.com/opennetworkinglab/ims-helm-charts)** *(1 day ago)*
-- [Add an IMS deployment component and drop the IMS-specific SD-Core values file](https://github.com/opennetworkinglab/aether-onramp/pull/278) on **[opennetworkinglab/aether-onramp](https://github.com/opennetworkinglab/aether-onramp)** *(1 day ago)*
-- [Release 0.0.3 and publish the chart only on tagged releases](https://github.com/opennetworkinglab/ims-helm-charts/pull/5) on **[opennetworkinglab/ims-helm-charts](https://github.com/opennetworkinglab/ims-helm-charts)** *(1 day ago)*
-- [Use IMS_DOMAIN for HSS realm and ENUM suffix in I-CSCF/S-CSCF cfg](https://github.com/opennetworkinglab/ims-helm-charts/pull/3) on **[opennetworkinglab/ims-helm-charts](https://github.com/opennetworkinglab/ims-helm-charts)** *(1 day ago)*
+- [Add e2e chart test job](https://github.com/omec-project/sdcore-helm-charts/pull/237) on **[omec-project/sdcore-helm-charts](https://github.com/omec-project/sdcore-helm-charts)** *(today)*
+- [Add local Helm chart mode to E2E workflow for sdcore-helm-charts](https://github.com/omec-project/.github/pull/248) on **[omec-project/.github](https://github.com/omec-project/.github)** *(today)*
+- [Lint workflows with actionlint/zizmor, document reusable workflows](https://github.com/omec-project/.github/pull/246) on **[omec-project/.github](https://github.com/omec-project/.github)** *(1 day ago)*
+- [Add job timeouts, retag GHCR images, simplify clang-format check](https://github.com/omec-project/.github/pull/245) on **[omec-project/.github](https://github.com/omec-project/.github)** *(1 day ago)*
+- [Fix reusable workflow checkout refs, artifact names and Go paths](https://github.com/omec-project/.github/pull/244) on **[omec-project/.github](https://github.com/omec-project/.github)** *(1 day ago)*
+- [Harden reusable workflows: least privilege, SHA pins, safer inputs](https://github.com/omec-project/.github/pull/243) on **[omec-project/.github](https://github.com/omec-project/.github)** *(1 day ago)*
+- [Update e2e-test.yml version](https://github.com/omec-project/pcf/pull/445) on **[omec-project/pcf](https://github.com/omec-project/pcf)** *(1 day ago)*
+- [Use internal :ref: links for blueprints in the quick reference table](https://github.com/opennetworkinglab/aether-docs/pull/108) on **[opennetworkinglab/aether-docs](https://github.com/opennetworkinglab/aether-docs)** *(2 days ago)*
 
 
 
