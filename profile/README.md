@@ -7,38 +7,38 @@ through open-source collaboration, patents, and strategic execution.
 
 #### 🚀 What I'm currently working on
 
-- **[omec-project/pcf](https://github.com/omec-project/pcf)** -  *(1 day ago)*
-- **[omec-project/amf](https://github.com/omec-project/amf)** -  *(1 day ago)*
-- **[omec-project/smf](https://github.com/omec-project/smf)** -  *(1 day ago)*
-- **[omec-project/simapp](https://github.com/omec-project/simapp)** - Sim subscription app for Aether *(1 day ago)*
-- **[omec-project/sdcore-docs](https://github.com/omec-project/sdcore-docs)** - Documentation for SD-Core project *(1 day ago)*
 - **[omec-project/udm](https://github.com/omec-project/udm)** -  *(1 day ago)*
-- **[opennetworkinglab/aether-onramp](https://github.com/opennetworkinglab/aether-onramp)** -  *(3 days ago)*
-- **[omec-project/sdcore-helm-charts](https://github.com/omec-project/sdcore-helm-charts)** - Helm charts used for SD-Core packaging *(3 days ago)*
+- **[omec-project/amf](https://github.com/omec-project/amf)** -  *(1 day ago)*
+- **[omec-project/upf](https://github.com/omec-project/upf)** - 5G Mobile Core User Plane *(1 day ago)*
+- **[omec-project/smf](https://github.com/omec-project/smf)** -  *(1 day ago)*
+- **[omec-project/nssf](https://github.com/omec-project/nssf)** -  *(1 day ago)*
+- **[omec-project/nrf](https://github.com/omec-project/nrf)** -  *(1 day ago)*
+- **[omec-project/ausf](https://github.com/omec-project/ausf)** -  *(1 day ago)*
+- **[omec-project/webconsole](https://github.com/omec-project/webconsole)** -  *(1 day ago)*
 
 
 
 #### 📦 Latest releases I've contributed to
 
-- **[omec-project/sdcore-helm-charts](https://github.com/omec-project/sdcore-helm-charts)** ([v6.1.8](https://github.com/omec-project/sdcore-helm-charts/releases/tag/v6.1.8)) - Helm charts used for SD-Core packaging *(3 days ago)*
-- **[omec-project/webconsole](https://github.com/omec-project/webconsole)** ([v3.1.6](https://github.com/omec-project/webconsole/releases/tag/v3.1.6)) -  *(3 days ago)*
-- **[omec-project/upf](https://github.com/omec-project/upf)** ([v2.6.7](https://github.com/omec-project/upf/releases/tag/v2.6.7)) - 5G Mobile Core User Plane *(3 days ago)*
-- **[omec-project/simapp](https://github.com/omec-project/simapp)** ([v1.10.1](https://github.com/omec-project/simapp/releases/tag/v1.10.1)) - Sim subscription app for Aether *(3 days ago)*
-- **[omec-project/util](https://github.com/omec-project/util)** ([v1.10.6](https://github.com/omec-project/util/releases/tag/v1.10.6)) -  *(5 days ago)*
-- **[omec-project/pfcpsim](https://github.com/omec-project/pfcpsim)** ([v1.5.12](https://github.com/omec-project/pfcpsim/releases/tag/v1.5.12)) - PFCP client simulator used for UPF testing *(5 days ago)*
-- **[opennetworkinglab/ims-helm-charts](https://github.com/opennetworkinglab/ims-helm-charts)** ([v0.0.6](https://github.com/opennetworkinglab/ims-helm-charts/releases/tag/v0.0.6)) -  *(5 days ago)*
-- **[omec-project/.github](https://github.com/omec-project/.github)** ([v0.1.7](https://github.com/omec-project/.github/releases/tag/v0.1.7)) -  *(5 days ago)*
+- **[omec-project/sdcore-helm-charts](https://github.com/omec-project/sdcore-helm-charts)** ([v6.1.8](https://github.com/omec-project/sdcore-helm-charts/releases/tag/v6.1.8)) - Helm charts used for SD-Core packaging *(4 days ago)*
+- **[omec-project/webconsole](https://github.com/omec-project/webconsole)** ([v3.1.6](https://github.com/omec-project/webconsole/releases/tag/v3.1.6)) -  *(4 days ago)*
+- **[omec-project/upf](https://github.com/omec-project/upf)** ([v2.6.7](https://github.com/omec-project/upf/releases/tag/v2.6.7)) - 5G Mobile Core User Plane *(4 days ago)*
+- **[omec-project/simapp](https://github.com/omec-project/simapp)** ([v1.10.1](https://github.com/omec-project/simapp/releases/tag/v1.10.1)) - Sim subscription app for Aether *(4 days ago)*
+- **[omec-project/util](https://github.com/omec-project/util)** ([v1.10.6](https://github.com/omec-project/util/releases/tag/v1.10.6)) -  *(6 days ago)*
+- **[omec-project/pfcpsim](https://github.com/omec-project/pfcpsim)** ([v1.5.12](https://github.com/omec-project/pfcpsim/releases/tag/v1.5.12)) - PFCP client simulator used for UPF testing *(6 days ago)*
+- **[opennetworkinglab/ims-helm-charts](https://github.com/opennetworkinglab/ims-helm-charts)** ([v0.0.6](https://github.com/opennetworkinglab/ims-helm-charts/releases/tag/v0.0.6)) -  *(6 days ago)*
+- **[omec-project/.github](https://github.com/omec-project/.github)** ([v0.1.7](https://github.com/omec-project/.github/releases/tag/v0.1.7)) -  *(6 days ago)*
 
 #### 🔧 Recent Pull Requests
 
-- [Enable modernize linter, drop gci hook, apply Go 1.27 idioms](https://github.com/omec-project/webconsole/pull/643) on **[omec-project/webconsole](https://github.com/omec-project/webconsole)** *(today)*
-- [Enable modernize linter, drop gci hook, apply Go 1.27 idioms](https://github.com/omec-project/udm/pull/446) on **[omec-project/udm](https://github.com/omec-project/udm)** *(today)*
-- [Enable modernize linter, drop gci hook, apply Go 1.27 idioms](https://github.com/omec-project/util/pull/359) on **[omec-project/util](https://github.com/omec-project/util)** *(today)*
-- [Enable modernize linter, drop gci hook, apply Go 1.27 idioms](https://github.com/omec-project/smf/pull/757) on **[omec-project/smf](https://github.com/omec-project/smf)** *(today)*
-- [Enable modernize linter, drop gci hook, apply Go 1.27 idioms](https://github.com/omec-project/upfadapter/pull/160) on **[omec-project/upfadapter](https://github.com/omec-project/upfadapter)** *(today)*
-- [Skip deregistration notify on same-AMF re-register; fix dereg reason](https://github.com/omec-project/udm/pull/445) on **[omec-project/udm](https://github.com/omec-project/udm)** *(today)*
-- [Add per-DNN P-CSCF, decode setup-failure N2, fix match-all filters](https://github.com/omec-project/smf/pull/756) on **[omec-project/smf](https://github.com/omec-project/smf)** *(1 day ago)*
-- [Enable modernize linter, drop gci hook, apply Go 1.27 idioms](https://github.com/omec-project/upf/pull/1475) on **[omec-project/upf](https://github.com/omec-project/upf)** *(1 day ago)*
+- [Keep live gNB connection on ID match; compare gNB ID bit length](https://github.com/omec-project/amf/pull/927) on **[omec-project/amf](https://github.com/omec-project/amf)** *(1 day ago)*
+- [Disable slice config API by default and report meter failures](https://github.com/omec-project/upf/pull/1478) on **[omec-project/upf](https://github.com/omec-project/upf)** *(1 day ago)*
+- [Keep in-use UE addresses reserved across restarts and config updates](https://github.com/omec-project/smf/pull/760) on **[omec-project/smf](https://github.com/omec-project/smf)** *(1 day ago)*
+- [Bind sessions by the named SUPI; store PS Data Off status by value](https://github.com/omec-project/pcf/pull/459) on **[omec-project/pcf](https://github.com/omec-project/pcf)** *(1 day ago)*
+- [Fix unguarded session state reads in PFCP response handlers](https://github.com/omec-project/smf/pull/759) on **[omec-project/smf](https://github.com/omec-project/smf)** *(1 day ago)*
+- [Use generated accessors instead of direct model field access](https://github.com/omec-project/nrf/pull/460) on **[omec-project/nrf](https://github.com/omec-project/nrf)** *(1 day ago)*
+- [Use generated accessors instead of direct model field access](https://github.com/omec-project/webconsole/pull/645) on **[omec-project/webconsole](https://github.com/omec-project/webconsole)** *(1 day ago)*
+- [Use generated accessors instead of direct model field access](https://github.com/omec-project/udr/pull/418) on **[omec-project/udr](https://github.com/omec-project/udr)** *(1 day ago)*
 
 
 
