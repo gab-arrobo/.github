@@ -7,38 +7,38 @@ through open-source collaboration, patents, and strategic execution.
 
 #### 🚀 What I'm currently working on
 
-- **[omec-project/sdcore-helm-charts](https://github.com/omec-project/sdcore-helm-charts)** - Helm charts used for SD-Core packaging *(1 day ago)*
-- **[omec-project/upf](https://github.com/omec-project/upf)** - 5G Mobile Core User Plane *(1 day ago)*
-- **[opennetworkinglab/ims-helm-charts](https://github.com/opennetworkinglab/ims-helm-charts)** -  *(1 day ago)*
-- **[opennetworkinglab/aether-docker-components](https://github.com/opennetworkinglab/aether-docker-components)** - Docker build for srsRAN *(1 day ago)*
-- **[opennetworkinglab/aether-website](https://github.com/opennetworkinglab/aether-website)** - Aether Project website *(1 day ago)*
-- **[opennetworkinglab/aether-onramp](https://github.com/opennetworkinglab/aether-onramp)** -  *(1 day ago)*
-- **[opennetworkinglab/aether-docs](https://github.com/opennetworkinglab/aether-docs)** -  *(1 day ago)*
-- **[omec-project/udm](https://github.com/omec-project/udm)** -  *(2 days ago)*
+- **[omec-project/simapp](https://github.com/omec-project/simapp)** - Sim subscription app for Aether *(today)*
+- **[omec-project/aether-pod-init](https://github.com/omec-project/aether-pod-init)** - Init container image for Aether SD-Core pods *(today)*
+- **[omec-project/sdcore-docs](https://github.com/omec-project/sdcore-docs)** - Documentation for Aether SD-Core, the open source cloud native 5G core *(today)*
+- **[omec-project/upfadapter](https://github.com/omec-project/upfadapter)** - PFCP adapter between SMF instances and the UPF in Aether SD-Core *(today)*
+- **[omec-project/metricfunc](https://github.com/omec-project/metricfunc)** - Metric Function *(today)*
+- **[omec-project/.github](https://github.com/omec-project/.github)** -  *(today)*
+- **[omec-project/aether-cni](https://github.com/omec-project/aether-cni)** - Dockerfile that incorporates and packages K8S CNI plugins used in Aether SD-Core (UPF in DPDK mode) *(today)*
+- **[omec-project/pfcpsim](https://github.com/omec-project/pfcpsim)** - PFCP client simulator used for UPF testing *(today)*
 
 
 
 #### 📦 Latest releases I've contributed to
 
-- **[omec-project/sdcore-helm-charts](https://github.com/omec-project/sdcore-helm-charts)** ([v6.2.2](https://github.com/omec-project/sdcore-helm-charts/releases/tag/v6.2.2)) - Helm charts used for SD-Core packaging *(1 day ago)*
-- **[omec-project/upf](https://github.com/omec-project/upf)** ([v2.7.2](https://github.com/omec-project/upf/releases/tag/v2.7.2)) - 5G Mobile Core User Plane *(1 day ago)*
-- **[opennetworkinglab/ims-helm-charts](https://github.com/opennetworkinglab/ims-helm-charts)** ([v0.0.7](https://github.com/opennetworkinglab/ims-helm-charts/releases/tag/v0.0.7)) -  *(1 day ago)*
-- **[opennetworkinglab/aether-docker-components](https://github.com/opennetworkinglab/aether-docker-components)** ([v1.2.1](https://github.com/opennetworkinglab/aether-docker-components/releases/tag/v1.2.1)) - Docker build for srsRAN *(1 day ago)*
-- **[omec-project/openapi](https://github.com/omec-project/openapi)** ([v2.8.1](https://github.com/omec-project/openapi/releases/tag/v2.8.1)) -  *(5 days ago)*
-- **[omec-project/smf](https://github.com/omec-project/smf)** ([v4.3.7](https://github.com/omec-project/smf/releases/tag/v4.3.7)) -  *(6 days ago)*
-- **[omec-project/pcf](https://github.com/omec-project/pcf)** ([v3.2.4](https://github.com/omec-project/pcf/releases/tag/v3.2.4)) -  *(6 days ago)*
-- **[omec-project/webconsole](https://github.com/omec-project/webconsole)** ([v3.1.7](https://github.com/omec-project/webconsole/releases/tag/v3.1.7)) -  *(1 week ago)*
+- **[omec-project/sdcore-helm-charts](https://github.com/omec-project/sdcore-helm-charts)** ([v6.2.2](https://github.com/omec-project/sdcore-helm-charts/releases/tag/v6.2.2)) - Helm charts to deploy the Aether SD-Core open source 5G core on Kubernetes *(2 days ago)*
+- **[omec-project/upf](https://github.com/omec-project/upf)** ([v2.7.2](https://github.com/omec-project/upf/releases/tag/v2.7.2)) - Open source 5G User Plane Function (UPF) based on BESS and DPDK, part of Aether SD-Core *(2 days ago)*
+- **[opennetworkinglab/ims-helm-charts](https://github.com/opennetworkinglab/ims-helm-charts)** ([v0.0.7](https://github.com/opennetworkinglab/ims-helm-charts/releases/tag/v0.0.7)) -  *(2 days ago)*
+- **[opennetworkinglab/aether-docker-components](https://github.com/opennetworkinglab/aether-docker-components)** ([v1.2.1](https://github.com/opennetworkinglab/aether-docker-components/releases/tag/v1.2.1)) - Docker build for srsRAN *(2 days ago)*
+- **[omec-project/openapi](https://github.com/omec-project/openapi)** ([v2.8.1](https://github.com/omec-project/openapi/releases/tag/v2.8.1)) - Go models and clients for the 3GPP 5G Core APIs, used by Aether SD-Core *(6 days ago)*
+- **[omec-project/smf](https://github.com/omec-project/smf)** ([v4.3.7](https://github.com/omec-project/smf/releases/tag/v4.3.7)) - 5G Session Management Function (SMF) in Go, part of Aether SD-Core *(1 week ago)*
+- **[omec-project/pcf](https://github.com/omec-project/pcf)** ([v3.2.4](https://github.com/omec-project/pcf/releases/tag/v3.2.4)) - 5G Policy Control Function (PCF) in Go, part of Aether SD-Core *(1 week ago)*
+- **[omec-project/webconsole](https://github.com/omec-project/webconsole)** ([v3.1.7](https://github.com/omec-project/webconsole/releases/tag/v3.1.7)) - Subscriber and network slice configuration service for Aether SD-Core *(1 week ago)*
 
 #### 🔧 Recent Pull Requests
 
-- [Document OnRamp Make targets for development and testing](https://github.com/opennetworkinglab/aether-docs/pull/133) on **[opennetworkinglab/aether-docs](https://github.com/opennetworkinglab/aether-docs)** *(1 day ago)*
-- [Address issue with artifacts uploads when action fails](https://github.com/opennetworkinglab/aether-docs/pull/132) on **[opennetworkinglab/aether-docs](https://github.com/opennetworkinglab/aether-docs)** *(1 day ago)*
-- [Adding a few targets for development purposes](https://github.com/opennetworkinglab/aether-onramp/pull/299) on **[opennetworkinglab/aether-onramp](https://github.com/opennetworkinglab/aether-onramp)** *(1 day ago)*
-- [Bump SD-Core/UPF charts to 6.2.2](https://github.com/opennetworkinglab/aether-docs/pull/131) on **[opennetworkinglab/aether-docs](https://github.com/opennetworkinglab/aether-docs)** *(1 day ago)*
-- [Bump SD-Core/UPF charts to 6.2.2](https://github.com/opennetworkinglab/aether-onramp/pull/298) on **[opennetworkinglab/aether-onramp](https://github.com/opennetworkinglab/aether-onramp)** *(1 day ago)*
-- [Add N3IWUE, a non-3GPP UE to test the N3IWF, to its blueprint](https://github.com/opennetworkinglab/aether-docs/pull/130) on **[opennetworkinglab/aether-docs](https://github.com/opennetworkinglab/aether-docs)** *(1 day ago)*
-- [Add N3IWUE, a non-3GPP UE to test the N3IWF, to its blueprint](https://github.com/opennetworkinglab/aether-onramp/pull/297) on **[opennetworkinglab/aether-onramp](https://github.com/opennetworkinglab/aether-onramp)** *(1 day ago)*
-- [Bump SD-Core/UPF and IMS charts and RAN images to rel-1.2.1](https://github.com/opennetworkinglab/aether-docs/pull/129) on **[opennetworkinglab/aether-docs](https://github.com/opennetworkinglab/aether-docs)** *(1 day ago)*
+- [Add root LICENSE and symlink LICENSES/Apache-2.0.txt to it](https://github.com/omec-project/webconsole/pull/651) on **[omec-project/webconsole](https://github.com/omec-project/webconsole)** *(today)*
+- [Add root LICENSE and symlink LICENSES/Apache-2.0.txt to it](https://github.com/omec-project/upfadapter/pull/165) on **[omec-project/upfadapter](https://github.com/omec-project/upfadapter)** *(today)*
+- [Add root LICENSE and symlink LICENSES/Apache-2.0.txt to it](https://github.com/omec-project/udr/pull/422) on **[omec-project/udr](https://github.com/omec-project/udr)** *(today)*
+- [Add root LICENSE and symlink LICENSES/Apache-2.0.txt to it](https://github.com/omec-project/udm/pull/452) on **[omec-project/udm](https://github.com/omec-project/udm)** *(today)*
+- [Add root LICENSE and symlink LICENSES/Apache-2.0.txt to it](https://github.com/omec-project/smf/pull/778) on **[omec-project/smf](https://github.com/omec-project/smf)** *(today)*
+- [Add root LICENSE and symlink LICENSES/Apache-2.0.txt to it](https://github.com/omec-project/simapp/pull/344) on **[omec-project/simapp](https://github.com/omec-project/simapp)** *(today)*
+- [Add root LICENSE and symlink LICENSES/Apache-2.0.txt to it](https://github.com/omec-project/sdcore-helm-charts/pull/258) on **[omec-project/sdcore-helm-charts](https://github.com/omec-project/sdcore-helm-charts)** *(today)*
+- [Add root LICENSE and symlink LICENSES/Apache-2.0.txt to it](https://github.com/omec-project/sdcore-docs/pull/142) on **[omec-project/sdcore-docs](https://github.com/omec-project/sdcore-docs)** *(today)*
 
 
 
